@@ -1,0 +1,6 @@
+{
+  "name": "Times Internet",
+  "description": "Official minimal enterprise website for Times Internet — Trading and Personal Services, located at Times Centre, FC-6, Film City, Sector 16A, Noida – 201301.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
